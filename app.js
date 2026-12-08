@@ -462,7 +462,7 @@ function renderSegmentIndex() {
               <span><strong>Buyers:</strong> ${seg.buyers}</span>
               <span><strong>Privacy:</strong> ${seg.privacy}</span>
             </div>
-            <a href="#start" class="segment-action-link">Start with ${seg.title} &rarr;</a>
+            <a href="https://app.lloura.space" class="segment-action-link">Start with ${seg.title} &rarr;</a>
           </div>
 
           <div class="segment-people">
